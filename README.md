@@ -1,6 +1,6 @@
 # WhatsApp Bot Faltas
 
-Bot em Python que envia mensagens automaticamente pelo WhatsApp para alunos que faltaram no dia, usando a planilha de presença como base.
+Automação em Python para envio de mensagens automaticamente pelo WhatsApp para alunos que faltaram no dia, usando a planilha de presença como base.
 
 ## Por que eu fiz isso
 
